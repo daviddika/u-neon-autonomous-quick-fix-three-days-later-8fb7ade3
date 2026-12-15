@@ -1,0 +1,1 @@
+Day 3 update: quick fix complete! I moved the button two pixels left; everything else had to move three days right.
